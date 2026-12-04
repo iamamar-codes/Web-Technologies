@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Booking</title>
     <style>
-        body{
-               background: #59C173;  /* fallback for old browsers */
-                background: -webkit-linear-gradient(to right, #5D26C1, #a17fe0, #59C173);  /* Chrome 10-25, Safari 5.1-6 */
-                background: linear-gradient(to right, #5D26C1, #a17fe0, #59C173); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-        
+        body {
+            background-color: #f0f4f8;
+            background-image: url("https://i.pinimg.com/736x/05/e1/c0/05e1c061424c66a2bc617a920a97768e.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
         }
-        .navbar{
-            background-color: whit;
+        .navbar {
+            /* background-color: rgb(59, 58, 58); */
             color: white;
             height: 65px;
             display: flex;
@@ -20,31 +22,37 @@
             padding: 0 20px;
             gap: 20px;
             border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5)
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
         }
-        .logo{
+        .logo {
             font-size: 28px;
             color: white;
             font-weight: bold;
-           font-family: Verdana, Geneva, Tahoma, sans-serif;
+           font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
         }
-        .logo:hover{
+        .logo:hover {
             color: darkorange;
             cursor: pointer;
         }
-        .search input{
+        .location {
+            cursor: pointer;
+        }
+        .search {
+            flex: 1;
+            display: flex;
+            height: 40px;
+        }
+        .search input {
             width: 100%;
             padding: 10px;
             font-size: 16px;
             border: none;
             border-radius: 10px;
-            gap: 10px;
-            
         }
-        .search input:focus{
-            background-color:burlywood
+        .search input:focus {
+            background-color: burlywood;
         }
-        .search button{
+        .search button {
             width: 55px;
             font-size: 20px;
             border: none;
@@ -52,47 +60,147 @@
             border-radius: 10px;
             margin-left: 5px;
         }
-    
-        .nav-item{
+        .nav-item {
             font-size: 14px;
             white-space: nowrap;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             color: black;
             font-weight: bold;
         }
-        .nav-item:hover{
-           color: white;
-           cursor: pointer;
-        }
-        .search{
-            flex: 1;
-            display: flex;
-            height: 40px;
-        }
-        .location{
+        .nav-item:hover {
+            color: white;
             cursor: pointer;
+        }
+        header {
+            height: 500px;
+            background-image: url("https://i.pinimg.com/1200x/45/26/d2/4526d2a65980018b807df679d65edfd4.jpg");
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        .book-btn{
+            color: black;
+            padding: 18px 50px;
+            font-size: medium;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: .5s;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        .book-btn:hover{
+            background-color: red;
+            transform: scale(1.15);
+            color: white;
+            box-shadow: 0 5px 20px black;
+        }
+        .card-container{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+
+        }
+        .Card{
+            width: 220px;
+            height: 250px;
+            background-color: white;
+            overflow: hidden;
+        }
+        .Card:hover{
+            transform: translateX(-16px);
+            transition: .5s;
+            justify-content: space-between;
+            border: 2px solid red;
+        }
+        .footer-container{
+            background-color: rgb(100, 21, 21);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        footer{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
         }
     </style>
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">
-            👽BOOKING
-        </div>
+        <div class="logo">👽BOOKING</div>
         <div class="location">
             Deliver to your<br>
             <strong>Home</strong>
         </div>
         <div class="search">
-            <input type="text"  placeholder="seacrh">
+            <input type="text" placeholder="search">
             <button>🔍</button>
         </div>
-        <div class="nav-item">
-            Sign in
-        </div>
-        <div class="nav-item">
-            Log in
-        </div>
+        <div class="nav-item">Sign in</div>
+        <div class="nav-item">Log in</div>
     </nav>
+
+    <header>
+        <button class="book-btn">
+           BOOK NOW
+        </button>
+    </header>
+    <SECtion class="card-container">
+        <div class="Card">
+            <img src="https://i.pinimg.com/736x/52/c4/8f/52c48f477aefa7fd178970ad5ea07711.jpg" alt="">
+        </div>
+        <div class="Card">
+            <img src="https://i.pinimg.com/1200x/d2/ca/26/d2ca26b5b0077686cbd49f189d88b0e1.jpg" alt="">
+        </div>
+        <div class="Card">
+            <img src="https://i.pinimg.com/236x/36/7a/82/367a82750703fbdb13bf5a716b7ec5da.jpg" alt="">
+        </div>
+        <div class="Card">
+            <img src="https://i.pinimg.com/236x/36/7a/82/367a82750703fbdb13bf5a716b7ec5da.jpg" alt="">
+        </div>
+    </SECtion>
+    <footer class="footer-container">
+        <div class="footer-box">
+            <h3>Booking </h3>
+            <p>Online Booking Placemet</p>
+            <p>Book your fav items</p>
+        </div>
+        <div class="footer-box">
+            <h3>Quick links</h3>
+            <p>Home</p>
+            <p>About</p>
+            <p>Services</p>
+            <p>Contact</p>
+        </div>
+        <div class="footer-box">
+            <h3>Customer Support</h3>
+            <p>Help Center</p>
+            <p>FAQ</p>
+            <P>Privacy Policy</P>
+            <p>Terms and conditions</p>
+        </div>
+        <div class="footer-box">
+            <h3>Follow Us:</h3>
+            <p>Instagram</p>
+            <p>Facebook</p>
+            <p>Youtube</p>
+        </div>
+        <div class="">
+            <p>
+                2026 Booking All rights reserved
+            </p>
+        </div>
+    </footer>
+
 </body>
 </html>
