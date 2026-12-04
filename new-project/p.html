@@ -14,7 +14,6 @@
             background-attachment: fixed;
         }
         .navbar {
-            /* background-color: rgb(59, 58, 58); */
             color: white;
             height: 65px;
             display: flex;
@@ -28,10 +27,10 @@
             font-size: 28px;
             color: white;
             font-weight: bold;
-           font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
         }
         .logo:hover {
-            color: darkorange;
+            color: red;
             cursor: pointer;
         }
         .location {
@@ -85,7 +84,7 @@
             margin: 20px;
             border-radius: 10px;
         }
-        .book-btn{
+        .book-btn {
             color: black;
             padding: 18px 50px;
             font-size: medium;
@@ -95,43 +94,58 @@
             border-radius: 20px;
             cursor: pointer;
         }
-        .book-btn:hover{
+        .book-btn:hover {
             background-color: red;
             transform: scale(1.15);
             color: white;
             box-shadow: 0 5px 20px black;
         }
-        .card-container{
+        .card-container {
             display: flex;
             justify-content: center;
             gap: 25px;
             margin-top: 30px;
-
+            padding: 0 20px;
         }
-        .Card{
-            width: 220px;
+        .card {
+            flex: 1;
+            max-width: 220px;
             height: 250px;
             background-color: white;
             overflow: hidden;
-        }
-        .Card:hover{
-            transform: translateX(-16px);
+            border-radius: 10px;
+            border: 2px solid transparent;
             transition: .5s;
-            justify-content: space-between;
-            border: 2px solid red;
         }
-        .footer-container{
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            border: 2px solid red;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+        .footer-container {
             background-color: rgb(100, 21, 21);
             color: white;
             padding: 30px;
             text-align: center;
             margin-top: 40px;
         }
-        footer{
+        footer {
             display: flex;
             justify-content: space-around;
             flex-wrap: wrap;
             gap: 20px;
+        }
+        .copy-rights {
+            width: 100%;
+            margin-top: 25px;
+            border-top: 1px solid gray;
+            padding-top: 15px;
         }
     </style>
 </head>
@@ -151,28 +165,28 @@
     </nav>
 
     <header>
-        <button class="book-btn">
-           BOOK NOW
-        </button>
+        <button class="book-btn">BOOK NOW</button>
     </header>
-    <SECtion class="card-container">
-        <div class="Card">
-            <img src="https://i.pinimg.com/736x/52/c4/8f/52c48f477aefa7fd178970ad5ea07711.jpg" alt="">
+
+    <section class="card-container">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/52/c4/8f/52c48f477aefa7fd178970ad5ea07711.jpg" alt="Hotel 1">
         </div>
-        <div class="Card">
-            <img src="https://i.pinimg.com/1200x/d2/ca/26/d2ca26b5b0077686cbd49f189d88b0e1.jpg" alt="">
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/d2/ca/26/d2ca26b5b0077686cbd49f189d88b0e1.jpg" alt="Hotel 2">
         </div>
-        <div class="Card">
-            <img src="https://i.pinimg.com/236x/36/7a/82/367a82750703fbdb13bf5a716b7ec5da.jpg" alt="">
+        <div class="card">
+            <img src="https://i.pinimg.com/236x/36/7a/82/367a82750703fbdb13bf5a716b7ec5da.jpg" alt="Hotel 3">
         </div>
-        <div class="Card">
-            <img src="https://i.pinimg.com/236x/36/7a/82/367a82750703fbdb13bf5a716b7ec5da.jpg" alt="">
+        <div class="card">
+            <img src="https://i.pinimg.com/236x/36/7a/82/367a82750703fbdb13bf5a716b7ec5da.jpg" alt="Hotel 4">
         </div>
-    </SECtion>
+    </section>
+
     <footer class="footer-container">
         <div class="footer-box">
-            <h3>Booking </h3>
-            <p>Online Booking Placemet</p>
+            <h3>Booking</h3>
+            <p>Online Booking Placement</p>
             <p>Book your fav items</p>
         </div>
         <div class="footer-box">
@@ -186,7 +200,7 @@
             <h3>Customer Support</h3>
             <p>Help Center</p>
             <p>FAQ</p>
-            <P>Privacy Policy</P>
+            <p>Privacy Policy</p>
             <p>Terms and conditions</p>
         </div>
         <div class="footer-box">
@@ -195,12 +209,9 @@
             <p>Facebook</p>
             <p>Youtube</p>
         </div>
-        <div class="">
-            <p>
-                2026 Booking All rights reserved
-            </p>
+        <div class="copy-rights">
+            <p>© 2026 Booking. All rights reserved</p>
         </div>
     </footer>
-
 </body>
 </html>
